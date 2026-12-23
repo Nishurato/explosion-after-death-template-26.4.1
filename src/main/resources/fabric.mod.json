@@ -2,16 +2,16 @@
 	"schemaVersion": 1,
 	"id": "explosion-after-death",
 	"version": "${version}",
-	"name": "Explosion after death",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Explosions After Death",
+	"description": "This is a simple mod when player dies he explodes. Also that haves multiplayer support. Just add this mod at the sever and play with friends. That's all.",
 	"authors": [
-		"Me!"
+		"Nishurato"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/Nishurato/explosions-after-death",
+		"sources": "https://github.com/Nishurato/explosions-after-death"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/explosion-after-death/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -31,7 +31,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": ">=26.2",
+		"minecraft": "~26.4.1",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
