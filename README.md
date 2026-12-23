@@ -1,9 +1,12 @@
-# Explosion after death
+# Explosions After Death
 
-## Setup
+![Title](title.png)
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Description
 
-## License
+This is a simple mod when player dies he explodes.
+Also that haves multiplayer support. Just add this mod at the sever and play with friends.
+That's all.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+![Look at me Steve](waterdropfail.webp)
+

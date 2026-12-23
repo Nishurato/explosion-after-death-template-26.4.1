@@ -2,6 +2,7 @@ package com.explosions;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
+import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.Level.ExplosionInteraction;
@@ -39,7 +40,7 @@ public class ExplosionAfterDeath implements ModInitializer {
 			if (className.equals("ServerPlayer")) {
 				// I want to explode player. More explosions!
 				LOGGER.info("Boom!");
-				level.explode(entity, entity.getX(), entity.getY(), entity.getZ(), 4.0f, ExplosionInteraction.TNT);
+				level.explode(entity, entity.getX(), entity.getY(), entity.getZ(), 8.0F, ExplosionInteraction.TNT);
 			}
 		});
 		
